@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Angga Kurniawan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f172a; /* slate-900 */
+      --card:#111827cc; /* glass */
+      --text:#e5e7eb;
+      --muted:#9ca3af;
+      --primary:#22c55e;
+      --accent:#38bdf8;
+      --border:#1f2937;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:'Poppins',system-ui,Arial; color:var(--text);
+      background: radial-gradient(1200px 600px at 80% -10%, #1f2937 0%, transparent 60%),
+                  radial-gradient(900px 500px at -10% 20%, #0ea5e9 0%, transparent 60%),
+                  var(--bg);
+    }
+    a{color:inherit; text-decoration:none}
+    .container{max-width:1100px; margin:auto; padding:20px}
+
+    /* NAV */
+    .nav{
+      position:sticky; top:0; backdrop-filter: blur(10px);
+      background: #02061780; border-bottom:1px solid var(--border);
+      z-index:10;
+    }
+    .nav-inner{display:flex; align-items:center; justify-content:space-between;}
+    .brand{font-weight:700; letter-spacing:.5px}
+    .menu a{margin-left:18px; color:var(--muted)}
+    .menu a:hover{color:#fff}
+
+    /* HERO */
+    .hero{display:grid; grid-template-columns:1.2fr .8fr; gap:30px; align-items:center; padding:40px 0}
+    .hero h1{font-size:42px; margin:0 0 10px}
+    .hero p{color:var(--muted); line-height:1.6}
+    .cta{margin-top:18px}
+    .btn{
+      display:inline-block; padding:10px 16px; border-radius:999px; margin-right:10px;
+      border:1px solid var(--border); transition:.2s ease;
+    }
+    .btn-primary{background:linear-gradient(90deg, var(--primary), var(--accent)); color:#022c22; font-weight:600}
+    .btn:hover{transform:translateY(-2px); box-shadow:0 10px 25px #00000040}
+
+    .avatar{
+      width:100%; aspect-ratio:1/1; border-radius:24px; background:
+      linear-gradient(135deg, #22c55e33, #38bdf833),
+      url('https://i.pravatar.cc/500?img=12') center/cover no-repeat;
+      border:1px solid var(--border);
+      box-shadow:0 20px 40px #00000060;
+    }
+
+    /* SECTION */
+    section{margin:20px 0}
+    .section-title{font-size:22px; margin-bottom:12px}
+
+    /* GRID */
+    .grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+    .card{
+      background:var(--card); border:1px solid var(--border); border-radius:18px; padding:16px;
+      backdrop-filter: blur(8px);
+      transition:.25s ease;
+    }
+    .card:hover{transform:translateY(-6px); box-shadow:0 20px 30px #00000050}
+    .card h3{margin:8px 0}
+    .muted{color:var(--muted); font-size:14px}
+
+    /* SKILLS */
+    .skills{display:flex; flex-wrap:wrap; gap:10px}
+    .chip{padding:8px 12px; border-radius:999px; border:1px solid var(--border); background:#02061780}
+
+    /* FOOTER */
+    footer{margin-top:30px; padding:20px 0; border-top:1px solid var(--border); color:var(--muted); text-align:center}
+
+    /* RESPONSIVE */
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:600px){
+      .grid{grid-template-columns:1fr}
+      .hero h1{font-size:32px}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <div class="nav">
+    <div class="container nav-inner">
+      <div class="brand">Angga.dev</div>
+      <div class="menu">
+        <a href="#about">Tentang</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#projects">Proyek</a>
+        <a href="#contact">Kontak</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- HERO -->
+    <div class="hero">
+      <div>
+        <h1>Halo, saya Angga 👋</h1>
+        <p>Mahasiswa Sistem Informasi yang tertarik pada dunia teknologi, desain, dan pengembangan digital. Saya fokus membangun solusi yang sederhana, modern, dan berguna.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#projects">Lihat Proyek</a>
+          <a class="btn" href="#contact">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="avatar"></div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-title">Tentang Saya</div>
+      <div class="card">
+        <p>Saya adalah mahasiswa Sistem Informasi yang memiliki minat dalam analisis sistem, desain UI/UX, dan pengembangan teknologi. Saya terbiasa menggunakan berbagai tools digital dan selalu ingin belajar hal baru untuk meningkatkan kemampuan.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="section-title">Keahlian</div>
+      <div class="skills">
+        <div class="chip">Microsoft Office</div>
+        <div class="chip">Canva</div>
+        <div class="chip">UI/UX Dasar</div>
+        <div class="chip">Analisis Sistem</div>
+        <div class="chip">Problem Solving</div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="section-title">Proyek</div>
+      <div class="grid">
+        <div class="card">
+          <div class="muted">Desain</div>
+          <h3>CV Profesional</h3>
+          <p>Membuat CV modern dan ATS-friendly menggunakan Canva dan Illustrator.</p>
+        </div>
+        <div class="card">
+          <div class="muted">Penulisan</div>
+          <h3>Artikel Akademik</h3>
+          <p>Menulis artikel tentang kontribusi media sosial dalam integrasi nasional.</p>
+        </div>
+        <div class="card">
+          <div class="muted">Desain</div>
+          <h3>Konten Sosial Media</h3>
+          <p>Membuat desain konten visual yang menarik dan engaging.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-title">Kontak</div>
+      <div class="card">
+        <p>Email: emailkamu@gmail.com</p>
+        <p>WhatsApp: 08xxxxxxxxxx</p>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Angga Kurniawan — Dibuat dengan HTML & CSS
+    </footer>
+
+  </div>
+
+</body>
+</html>
